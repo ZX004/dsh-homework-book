@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Homework book",
+    "description": "Adds a book icon in the top-right corner that opens a panel of pinned Chaoxing assignments and exams, with refresh, login, collapsible groups, and double-click opening."
+  }
+}

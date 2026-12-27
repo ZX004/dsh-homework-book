@@ -1,0 +1,57 @@
+{
+  "name": "dsh-homework-book",
+  "version": "0.1.0",
+  "description": "A book button in the DSH top-right corner that opens a Chaoxing pinned-course homework and exam panel.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dzq",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "chaoxing",
+    "homework",
+    "学习通"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-github-username/dsh-homework-book.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-github-username/dsh-homework-book/issues"
+  },
+  "homepage": "https://github.com/your-github-username/dsh-homework-book#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "scraper",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}
