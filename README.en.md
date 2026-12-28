@@ -6,12 +6,14 @@ An unofficial DeepSeek Harness (DSH) plugin. Click the book icon in the top-righ
 
 > Not affiliated with Chaoxing. The plugin only reads assignment and exam information. It never submits assignments, starts an exam, or modifies any Chaoxing data.
 
+> **Pinned-course limitation:** This version only reliably reads courses you have **pinned** in Chaoxing. Unpinned courses may be missed, misread, or mixed up; pin the courses you want to view in Chaoxing before refreshing. This limitation is planned to be improved in a future version.
+
 ## Features
 
 - Book icon in the top-right corner with an unfinished-count badge
 - Three assignment groups: **Open**, **Done · not yet due**, and **History**, each collapsible
 - A separate **Exams** group below Open, showing both pending and completed exams; completed exams are dimmed, pending exams show remaining time
-- Only courses you pinned in Chaoxing are shown
+- Only courses you **pinned** in Chaoxing are reliably supported; unpinned courses may be missed or misread
 - The refresh button in the panel header runs one read-only scrape; the icon spins until the scrape finishes
 - When the login session expires, a **Log in** button appears; it opens an Edge window for you to sign in
 - Double-click an assignment or exam row to open the corresponding Chaoxing page
@@ -47,10 +49,11 @@ On DSH Desktop, install from the Plugins page instead of running the CLI while t
 
 ## First use
 
-1. Click the book icon, then the **refresh** button.
-2. If the panel reports that the login session expired, click **Log in** and complete the sign-in in the Edge window.
-3. The window closes by itself after a successful login, and the plugin scrapes once.
-4. Data lives under `%USERPROFILE%\.chaoxing-homework` (Windows) or `~/.chaoxing-homework`:
+1. Pin the courses you want to view in Chaoxing first; this version only reliably reads pinned courses, and unpinned courses may be missed or misread.
+2. Click the book icon, then the **refresh** button.
+3. If the panel reports that the login session expired, click **Log in** and complete the sign-in in the Edge window.
+4. The window closes by itself after a successful login, and the plugin scrapes once.
+5. Data lives under `%USERPROFILE%\.chaoxing-homework` (Windows) or `~/.chaoxing-homework`:
 
 ```
 .chaoxing-homework/
@@ -101,7 +104,7 @@ The plugin sets `CX_HOME` to `homeDir` automatically.
 
 - Tested only on Windows with Microsoft Edge. On Linux/macOS set `CX_CHANNEL=chromium` and run `playwright install chromium`
 - Chaoxing may change its pages or APIs; on failure the previous data is kept
-- Only pinned courses are scraped, to keep request volume low
+- Only pinned courses are reliably supported; unpinned courses may be missed, misread, or mixed up. Pin the courses you want to view before refreshing. Reading only pinned courses also helps keep request volume low and avoid anti-bot triggers. This limitation is planned to be improved in a future version
 - Scheduled scraping is not included; the plugin scrapes only when you click refresh
 - AI summaries are not shown in the panel (`summary.py` is a separate utility)
 
