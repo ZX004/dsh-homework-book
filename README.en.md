@@ -22,7 +22,7 @@ An unofficial DeepSeek Harness (DSH) plugin. Click the book icon in the top-righ
 
 | Item | Notes |
 |---|---|
-| DSH | Tested on DSH Desktop **0.2.2-rc.5** |
+| DSH | Tested on DSH Desktop **0.2.2-rc.5**; 0.1.0 also passed an isolated-profile install check on **0.4.0-rc.1** |
 | OS | Windows 10/11, using the installed Microsoft Edge |
 | Python | 3.10 or newer |
 | Python packages | `pip install -r scraper/requirements.txt` (`playwright`, `lxml`) |

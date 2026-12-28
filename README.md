@@ -22,7 +22,7 @@
 
 | 项 | 说明 |
 |---|---|
-| DSH | 在 DSH Desktop **0.2.2-rc.5** 上测试 |
+| DSH | 在 DSH Desktop **0.2.2-rc.5** 上测试；0.1.0 已在 **0.4.0-rc.1** 上通过隔离 profile 安装检查 |
 | 系统 | Windows 10/11（脚本默认使用系统自带的 Microsoft Edge） |
 | Python | 3.10 及以上 |
 | Python 依赖 | `pip install -r scraper/requirements.txt`（需要 `playwright` 和 `lxml`） |
